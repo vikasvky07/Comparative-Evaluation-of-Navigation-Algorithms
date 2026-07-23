@@ -1,0 +1,8 @@
+=== MPC ===
+Run time:        180.0s
+Path traveled:   76.38m
+Ideal path:      74.61m
+Efficiency:      97.7%
+Goal reached:    True
+Obstacles hit:   2
+Waypoint times:  {0: 30.8, 1: 79.01, 2: 125.42, 3: 176.11}

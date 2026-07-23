@@ -1,0 +1,8 @@
+=== PID(base) ===
+Run time:        187.5s
+Path traveled:   78.92m
+Ideal path:      74.61m
+Efficiency:      94.5%
+Goal reached:    True
+Obstacles hit:   13
+Waypoint times:  {0: 41.26, 1: 89.95, 2: 133.12, 3: 187.49}

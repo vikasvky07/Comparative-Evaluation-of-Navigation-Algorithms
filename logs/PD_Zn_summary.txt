@@ -1,0 +1,8 @@
+=== PD_Zn ===
+Run time:        30.1s
+Path traveled:   7.05m
+Ideal path:      74.61m
+Efficiency:      1057.6%
+Goal reached:    False
+Obstacles hit:   5
+Waypoint times:  {}

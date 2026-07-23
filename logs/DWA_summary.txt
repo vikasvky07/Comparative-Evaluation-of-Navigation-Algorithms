@@ -1,0 +1,8 @@
+=== DWA ===
+Run time:        120.0s
+Path traveled:   23.06m
+Ideal path:      74.61m
+Efficiency:      323.5%
+Goal reached:    False
+Obstacles hit:   16
+Waypoint times:  {0: 35.93}

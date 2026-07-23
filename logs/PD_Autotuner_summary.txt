@@ -1,0 +1,8 @@
+=== PD_Autotuner ===
+Run time:        180.1s
+Path traveled:   75.67m
+Ideal path:      74.61m
+Efficiency:      98.6%
+Goal reached:    True
+Obstacles hit:   3
+Waypoint times:  {0: 180.0, 1: 84.93, 2: 128.52, 3: 171.97}

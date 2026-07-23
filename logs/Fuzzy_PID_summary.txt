@@ -1,0 +1,8 @@
+=== Fuzzy_PID ===
+Run time:        120.0s
+Path traveled:   44.53m
+Ideal path:      74.61m
+Efficiency:      167.6%
+Goal reached:    False
+Obstacles hit:   9
+Waypoint times:  {0: 48.07, 1: 98.97}

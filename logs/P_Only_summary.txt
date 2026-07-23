@@ -1,0 +1,8 @@
+=== P_Only ===
+Run time:        210.0s
+Path traveled:   84.58m
+Ideal path:      74.61m
+Efficiency:      88.2%
+Goal reached:    True
+Obstacles hit:   19
+Waypoint times:  {0: 46.88, 1: 97.73, 2: 148.66, 3: 209.08}
